@@ -21,6 +21,7 @@ I work on machine learning for network security: intrusion detection that adapts
 
 | Project | What it is |
 | --- | --- |
+| [bounty-scope-guard](https://github.com/akshayaakkuz/bounty-scope-guard) | Offline scope checker for bug bounty targets: deny-wins rules, strict URL/host normalisation, and a reason for every verdict. Dependency-free Python, tested, with CI. |
 | [sshd-authlog-triage](https://github.com/akshayaakkuz/sshd-authlog-triage) | Turns sshd `auth.log` into MITRE ATT&CK-mapped alerts for password guessing, password spraying and logins that follow a failure burst. Dependency-free Python, tested, with CI. |
 | [FE-AE](https://github.com/akshayaakkuz/FE-AE) | Code for the paper on a fractal–entropy drift signal with an adaptive ensemble for concept drift in intrusion detection. |
 | [flowguard-ids-baseline](https://github.com/akshayaakkuz/flowguard-ids-baseline) | Dependency-free anomaly-detection baseline for network flows using robust (median/MAD) statistics, with explainable scores. |
@@ -35,4 +36,5 @@ I work on machine learning for network security: intrusion detection that adapts
 | Machine learning | Python, PyTorch, TensorFlow, scikit-learn, model evaluation |
 | Security research | Adaptive IDS, concept drift, ensemble learning, adversarial robustness, anomaly detection |
 | Blue team | Log analysis, detection-as-code, MITRE ATT&CK mapping |
+| AppSec | Scope-respecting bug bounty tooling, URL and host normalisation |
 | Engineering | pytest, GitHub Actions, reproducible experiments |
