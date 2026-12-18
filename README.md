@@ -21,6 +21,7 @@ I work on machine learning for network security: intrusion detection that adapts
 
 | Project | What it is |
 | --- | --- |
+| [nslkdd-drift-detector-bench](https://github.com/akshayaakkuz/nslkdd-drift-detector-bench) | Benchmark of DDM, EDDM and Page-Hinkley drift detectors on an NSL-KDD stream with a known change point: detection delay, false alarms and label cost against static and continually updated baselines. Tested, with CI. |
 | [bounty-scope-guard](https://github.com/akshayaakkuz/bounty-scope-guard) | Offline scope checker for bug bounty targets: deny-wins rules, strict URL/host normalisation, and a reason for every verdict. Dependency-free Python, tested, with CI. |
 | [sshd-authlog-triage](https://github.com/akshayaakkuz/sshd-authlog-triage) | Turns sshd `auth.log` into MITRE ATT&CK-mapped alerts for password guessing, password spraying and logins that follow a failure burst. Dependency-free Python, tested, with CI. |
 | [FE-AE](https://github.com/akshayaakkuz/FE-AE) | Code for the paper on a fractal–entropy drift signal with an adaptive ensemble for concept drift in intrusion detection. |
