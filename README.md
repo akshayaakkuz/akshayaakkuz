@@ -21,6 +21,7 @@ I work on machine learning for network security: intrusion detection that adapts
 
 | Project | What it is |
 | --- | --- |
+| [sigma-rule-testbench](https://github.com/akshayaakkuz/sigma-rule-testbench) | Detection-as-code in miniature: 12 Sigma rules for Linux and Windows process events, each with match / no-match test events, a linter and a small evaluator. Tested, with CI. |
 | [nslkdd-drift-detector-bench](https://github.com/akshayaakkuz/nslkdd-drift-detector-bench) | Benchmark of DDM, EDDM and Page-Hinkley drift detectors on an NSL-KDD stream with a known change point: detection delay, false alarms and label cost against static and continually updated baselines. Tested, with CI. |
 | [bounty-scope-guard](https://github.com/akshayaakkuz/bounty-scope-guard) | Offline scope checker for bug bounty targets: deny-wins rules, strict URL/host normalisation, and a reason for every verdict. Dependency-free Python, tested, with CI. |
 | [sshd-authlog-triage](https://github.com/akshayaakkuz/sshd-authlog-triage) | Turns sshd `auth.log` into MITRE ATT&CK-mapped alerts for password guessing, password spraying and logins that follow a failure burst. Dependency-free Python, tested, with CI. |
@@ -36,6 +37,6 @@ I work on machine learning for network security: intrusion detection that adapts
 | --- | --- |
 | Machine learning | Python, PyTorch, TensorFlow, scikit-learn, model evaluation |
 | Security research | Adaptive IDS, concept drift, ensemble learning, adversarial robustness, anomaly detection |
-| Blue team | Log analysis, detection-as-code, MITRE ATT&CK mapping |
+| Blue team | Log analysis, Sigma rules, detection-as-code, MITRE ATT&CK mapping |
 | AppSec | Scope-respecting bug bounty tooling, URL and host normalisation |
 | Engineering | pytest, GitHub Actions, reproducible experiments |
